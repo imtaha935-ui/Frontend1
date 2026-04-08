@@ -87,6 +87,5 @@ function createParticipantToken(
       agents: [{ agentName }],
     });
   }
-
   return at.toJwt();
 }
